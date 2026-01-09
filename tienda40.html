@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puesto 40</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: url("fondo_40.png") center 20% / cover no-repeat;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header h1 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        header span {
+            background: white;
+            color: black;
+            font-size: 42px;
+            padding: 10px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.3);
+        }
+
+        /* Contenedor de imagen */
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        #visor {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.3);
+            max-width: 400px;
+        }
+
+        #visor img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Bloques de información */
+        .info {
+            text-align: center;
+            background: white;
+            margin: 20px auto;
+            padding: 15px 30px;
+            max-width: 600px;
+            border-radius: 10px;
+            font-size: 24px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.3);
+        }
+
+        .telefono {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1><span>Puesto 40</span></h1>
+</header>
+
+<div class="contenedor">
+    <div id="visor">
+        <img id="puesto40" src="t_40.png" alt="Imagen del puesto 40">
+    </div>
+</div>
+
+<div class="info">
+    El puesto 40 de la central de abastos de Villa Guerrero ofrece:
+</div>
+
+<div class="info">
+    🔔 <strong>Campanilla</strong>
+</div>
+
+<div class="info">
+    Más información al teléfono: <span class="telefono">792 365 2738</span>
+</div>
+
+</body>
+</html>
